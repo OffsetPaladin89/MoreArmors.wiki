@@ -1,4 +1,4 @@
-### Work in Progress
+### **Work in Progress**
 
 Join the MoreArmors [Discord](https://discord.gg/invite/ZK7mJtN24h)!
 
