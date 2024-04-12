@@ -6,14 +6,14 @@ morearmors.*
   * morearmors.give
   * morearmors.reload
 
-morearmors.edit:
+morearmors.edit
 * description: Gives access to edit all MoreArmors items.
 * default: op
 
-morearmors.give:
+morearmors.give
 * description: Gives access to give all MoreArmors items.
 * default: op
 
-morearmors.reload:
+morearmors.reload
 * descriptions: Allows reloading MoreArmors config.
 * default: op
