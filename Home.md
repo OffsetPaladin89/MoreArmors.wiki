@@ -1,4 +1,6 @@
-### THIS WIKI IS CURRENTLY A WORK IN PROGRESS
+### Work in Progress
+
+
 
 ## Installation
 1. Download MoreArmors from [Github](https://github.com/OffsetPaladin89/MoreArmors/releases) or from [Bukkit](https://dev.bukkit.org/projects/morearmors/files).
