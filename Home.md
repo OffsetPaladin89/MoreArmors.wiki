@@ -14,5 +14,5 @@ Join the MoreArmors [Discord](https://discord.gg/invite/ZK7mJtN24h)!
 * Gen 3
 
 ## Commands and Permissions
-* Commands
+* [Commands](https://github.com/OffsetPaladin89/MoreArmors/wiki/Commands)
 * [Permissions](https://github.com/OffsetPaladin89/MoreArmors/wiki/Permissions)
