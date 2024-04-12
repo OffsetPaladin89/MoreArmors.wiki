@@ -1,5 +1,6 @@
 ### Work in Progress
-***
+
+Join the MoreArmors [Discord](https://discord.gg/invite/ZK7mJtN24h)!
 
 ## Installation
 1. Download MoreArmors from [Github](https://github.com/OffsetPaladin89/MoreArmors/releases) or from [Bukkit](https://dev.bukkit.org/projects/morearmors/files).
