@@ -15,4 +15,4 @@ Join the MoreArmors [Discord](https://discord.gg/invite/ZK7mJtN24h)!
 
 ## Commands and Permissions
 * Commands
-* Permissions
+* [Permissions](https://github.com/OffsetPaladin89/MoreArmors/wiki/Permissions)
