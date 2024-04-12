@@ -1,3 +1,5 @@
+### THIS WIKI IS CURRENTLY A WORK IN PROGRESS
+
 ## Installation
 1. Download MoreArmors from [Github](https://github.com/OffsetPaladin89/MoreArmors/releases) or from [Bukkit](https://dev.bukkit.org/projects/morearmors/files).
 2. Download ProtocolLib from [Github](https://github.com/dmulloy2/ProtocolLib/releases/) or from [SpigotMC](https://www.spigotmc.org/resources/protocollib.1997/).
