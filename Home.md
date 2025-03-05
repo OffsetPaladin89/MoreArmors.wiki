@@ -8,11 +8,5 @@ Join the MoreArmors [Discord](https://discord.gg/invite/ZK7mJtN24h)!
 3. Add MoreArmors and ProtocolLib to your plugins folder.
 4. **Restart** your server, reloading will likely cause issues!
 
-## Armor Sets
-* [Gen 1](https://github.com/OffsetPaladin89/MoreArmors/wiki/Gen-1)
-* Gen 2
-* Gen 3
-
-## Commands and Permissions
-* [Commands](https://github.com/OffsetPaladin89/MoreArmors/wiki/Commands)
+## Permissions
 * [Permissions](https://github.com/OffsetPaladin89/MoreArmors/wiki/Permissions)
